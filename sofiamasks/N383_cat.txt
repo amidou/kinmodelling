@@ -1,0 +1,22 @@
+# SoFiA source catalogue
+# Creator: SoFiA 2.5.1 (16-Mar-2023)
+# Time:    Thu, 04 Dec 2025, 17:28:30
+#
+# Note that the plain-text catalogue is solely intended for
+# visual inspection and should not be used for quantitative
+# analysis due to limited precision and the lack of Unified
+# Content Descriptors.  The XML catalogue should instead be
+# imported into Python or VO-compatible software to analyse
+# the source parameters measured by SoFiA, e.g. through the
+# astropy.io.votable module of Astropy.
+#
+# Header rows:
+#   1 = column number
+#   2 = parameter name
+#   3 = parameter unit
+#
+#                           1             2             3             4             5             6             7             8             9            10            11            12            13            14            15            16            17            18            19            20            21            22            23            24            25            26            27            28            29            30            31            32            33            34            35            36            37            38            39            40            41            42            43            44            45            46
+#                        name            id             x             y             z         x_min         x_max         y_min         y_max         z_min         z_max         n_pix         f_min         f_max         f_sum           rel          flag          fill          mean           std          skew          kurt           rms           w20           w50          wm50       ell_maj       ell_min        ell_pa     ell3s_maj     ell3s_min      ell3s_pa        kin_pa         err_x         err_y         err_z     err_f_sum            ra           dec         v_rad        x_peak        y_peak        z_peak       ra_peak      dec_peak    v_rad_peak
+#                           -             -           pix           pix           pix           pix           pix           pix           pix           pix           pix             -       Jy/beam       Jy/beam       Jy/beam             -             -             -       Jy/beam       Jy/beam             -             -       Jy/beam           pix           pix           pix           pix           pix           deg           pix           pix           deg           deg           pix           pix           pix       Jy/beam           deg           deg           m/s           pix           pix           pix           deg           deg           m/s
+
+  "SoFiA J010724.96+322445.1"             1    253.790490    252.778061     43.617633           168           341           158           346             7            80        115217     -0.001880      0.009698    131.584556      0.000000             0      0.047345      2.676390      2.430428      1.014771      1.190144   4.24474e-04     54.189909     52.558051     53.806433     86.155807     68.237532    -42.812450     94.135967     72.521648    -43.359114    142.086909      0.040815      0.039513      0.017319      0.144082     16.854020     32.412528   4.93618e+06           246           246            65     16.854110     32.412462   5.15000e+06
